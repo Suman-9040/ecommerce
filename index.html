@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Demo</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>E-Commerce Store Demo</h1>
+        <p>Creative shopping UI with category filters and quick cart tracking.</p>
+      </header>
+
+      <section class="toolbar">
+        <div class="pill-group" id="categoryFilters">
+          <button class="pill active" data-category="All" type="button">All</button>
+          <button class="pill" data-category="Accessories" type="button">Accessories</button>
+          <button class="pill" data-category="Peripherals" type="button">Peripherals</button>
+        </div>
+        <div class="summary">
+          <p class="cart">Cart: <span id="cartCount">0</span></p>
+          <p class="wishlist">Wishlist: <span id="wishlistCount">0</span></p>
+          <button id="openCartBtn" class="cart-open-btn" type="button">
+            View Cart
+          </button>
+        </div>
+      </section>
+
+      <section class="controls">
+        <input id="searchInput" type="text" placeholder="Search products..." />
+        <select id="sortSelect">
+          <option value="default">Sort: Default</option>
+          <option value="priceLow">Price: Low to High</option>
+          <option value="priceHigh">Price: High to Low</option>
+        </select>
+      </section>
+
+      <section id="productList" class="grid"></section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="closeCartBtn" type="button">Close</button>
+      </div>
+      <div id="cartItems" class="cart-items">
+        <p class="empty-text">No items in cart yet.</p>
+      </div>
+      <div class="cart-footer">
+        <p>Total: Rs. <span id="cartTotal">0</span></p>
+        <button id="checkoutBtn" class="checkout-btn" type="button">
+          Buy Now
+        </button>
+      </div>
+    </aside>
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+    <div id="toast" class="toast"></div>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
